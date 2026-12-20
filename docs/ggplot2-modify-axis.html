@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Learn ggplot2 in R: recipes for scatter, line, bar, box, facets, themes - run in browser.">
+<meta name="description" content="Set ggplot2 axis limits, breaks, labels and position with scale_x_continuous(), scale_y_continuous(), scale_x_discrete() and scale_y_discrete().">
 
-<title>11&nbsp; Modify Axis – Data Visualization with ggplot2</title>
+<title>Change ggplot2 axes: limits, breaks, labels and position</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -85,9 +85,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-93940b3b3c8f18ccfbb4d0fac2c5b15b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-ed40b6d0673a2b74ceb9e3d6257bd262.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-93940b3b3c8f18ccfbb4d0fac2c5b15b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-aaff69487922558d4b4af25697828b8a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f6a294580c95a91651e12580b1306140.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-aaff69487922558d4b4af25697828b8a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -122,13 +122,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="./site-kit/rsa-signup.js" defer=""></script>
 
 
-<meta property="og:title" content="11&nbsp; Modify Axis – Data Visualization with ggplot2">
+<meta property="og:title" content="Change ggplot2 axes: limits, breaks, labels and position">
 <meta property="og:description" content="Learn ggplot2 in R: recipes for scatter, line, bar, box, facets, themes - run in browser.">
 <meta property="og:image" content="https://viz-ggplot2.rsquaredacademy.com/img/social-card.png">
 <meta property="og:site_name" content="Data Visualization with ggplot2">
 <meta property="og:image:height" content="630">
 <meta property="og:image:width" content="1200">
-<meta name="twitter:title" content="11&nbsp; Modify Axis – Data Visualization with ggplot2">
+<meta name="twitter:title" content="Change ggplot2 axes: limits, breaks, labels and position">
 <meta name="twitter:description" content="Learn ggplot2 in R: recipes for scatter, line, bar, box, facets, themes - run in browser.">
 <meta name="twitter:image" content="https://viz-ggplot2.rsquaredacademy.com/img/social-card.png">
 <meta name="twitter:site" content="@rsquaredacademy">
